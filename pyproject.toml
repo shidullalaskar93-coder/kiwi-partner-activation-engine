@@ -1,0 +1,9 @@
+[project]
+name = "kiwipulse"
+version = "0.1.0"
+description = "KiwiPulse: Retail Distribution & Partner Activation Engine"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
